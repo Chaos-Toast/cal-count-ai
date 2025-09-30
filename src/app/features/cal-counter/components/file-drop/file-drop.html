@@ -1,0 +1,7 @@
+<form #imageForm>
+    <!--<input type="file" accept="image/*" (change)="fileDropped($event, imageForm)">-->
+    <input type="file" accept="image/*" (change)="fileSubmittedOutput.emit({
+        event: $event, 
+        formData: imageForm
+        })"/>
+</form>
